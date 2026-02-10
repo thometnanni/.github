@@ -6,7 +6,7 @@ We are a design studio working at the intersection of technology, journalism and
 
 Through software, tools, and interface design, we produce website, spatial installations, and printed matter for researchers, activists, artists, and organizations.
 
-Our work is [open source](https://github.com/thometnanni/krisenstab) and we document our [process](https://www.are.na/krisenstab/) on a regular basis. 
+Our work is [open source](https://github.com/thometnanni/krisenstab) and we document our [process](https://www.are.na/krisenstab/) on a regular basis.   
 [Reach out](mailto:hi@thometnanni.net) for collaborations, commissions, or questions.
 
 
