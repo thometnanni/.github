@@ -1,12 +1,14 @@
-## Hi there 👋
+Berlin,  
+26 January 2026
 
-<!--
+Good morning,  
+We are a design studio working at the intersection of technology, journalism and culture. We specialise in creating hybrid interfaces for complex datasets, enabling new forms of exploration and understanding.
 
-**Here are some ideas to get you started:**
+Through software, tools, and interface design, we produce website, spatial installations, and printed matter for researchers, activists, artists, and organizations.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Our work is [open source](https://github.com/thometnanni/krisenstab) and we document our [process](https://www.are.na/krisenstab/) on a regular basis. 
+[Reach out](mailto:hi@thometnanni.net) for collaborations, commissions, or questions.
+
+
+Best,  
+Giacomo & Fidel
